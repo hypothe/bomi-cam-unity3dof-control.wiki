@@ -29,7 +29,7 @@ $ xauth +local:docker
 ```bash
 ../bomi-cam-unity3dof-control$ bash ./bomi_fama_nodejs/docker_run_scripts/run_nodejs.sh
 ```
-These scripts already expose the necessary ports for the inter-container communication (passing through the localhost instead of a private network) and bind the XServer in the case of the Python GUI.
+These scripts already expose the necessary ports for accessing the WebGL application from the localhost - while the inter-container communication is in a private network - and bind the XServer in the case of the Python GUI.
 
 - The Node.JS will start autonomously, while the python GUI can be run by typing in the shell attached to the `hypothe/bomi_fama` container:
 
