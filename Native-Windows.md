@@ -1,4 +1,4 @@
-# Native Windows
+# 🪟 Native Windows
 
 If you prefer to run the scripts on your host machine, without having docker, there is a bit more setup that needs to be done (and the operations have not been thoroughly tested in our development process, so expect inaccuracies in the process here described!).
 
