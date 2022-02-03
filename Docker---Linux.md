@@ -24,11 +24,12 @@ $ xauth +local:docker
 - Then you can spin up the two containers that make up the project using the launch scripts provided in each submodule, to be executed in two different shells
 
 ```bash
-../bomi-cam-unity3dof-control$ bash ./markerlessBoMI_FaMa/docker_run_scripts/run_bomi.sh
-```
-```bash
 ../bomi-cam-unity3dof-control$ bash ./bomi_fama_nodejs/docker_run_scripts/run_nodejs.sh
 ```
+```bash
+../bomi-cam-unity3dof-control$ bash ./markerlessBoMI_FaMa/docker_run_scripts/run_bomi.sh
+```
+
 These scripts already expose the necessary ports for accessing the WebGL application from the localhost - while the inter-container communication is in a private network - and bind the XServer in the case of the Python GUI.
 
 - The Node.JS will start autonomously, while the python GUI can be run by typing in the shell attached to the `hypothe/bomi_fama` container:
@@ -36,6 +37,8 @@ These scripts already expose the necessary ports for accessing the WebGL applica
 ```bash
 ~/biorob# python main_mechanism.py
 ```
+
+> Note: do not run the python script before the Node.JS container is up, or the former won't be able to connect to the latter.
 
 ![python GUI](https://github.com/hypothe/bomi-cam-unity3dof-control/blob/main/.github/images/python_gui.jpg)
 
