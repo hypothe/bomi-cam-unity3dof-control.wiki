@@ -2,6 +2,7 @@
 
 ## Prerequisites
 
+- Install [WSL2](https://docs.microsoft.com/en-us/windows/wsl/install) if not already present
 - Install [Docker Desktop](https://docs.docker.com/engine/install/) following the instructions for Windows, which already features in - among others - the Docker-Compose app
 
 ## Install
