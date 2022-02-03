@@ -5,7 +5,7 @@
 # Installing and Running
 
 * 🪟 Windows
-  * [WSL2]()
+  * [🐋 Docker-Compose - WSL2 [Recommended]](https://github.com/hypothe/bomi-cam-unity3dof-control/wiki/Docker-Compose-WSL2)
   * [Native Windows]()
 
 * 🐧 Linux
