@@ -9,4 +9,5 @@
   * [Native Windows]()
 
 * 🐧 Linux
-  * [🐋 Docker-Compose - Linux](https://github.com/hypothe/bomi-cam-unity3dof-control/wiki/Docker-Compose---Linux)
+  * [🐋 Docker-Compose - Linux [Recommended]](https://github.com/hypothe/bomi-cam-unity3dof-control/wiki/Docker-Compose---Linux)
+  * [🐋 Docker- Linux](https://github.com/hypothe/bomi-cam-unity3dof-control/wiki/Docker---Linux)
