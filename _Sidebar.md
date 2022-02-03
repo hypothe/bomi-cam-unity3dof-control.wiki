@@ -6,6 +6,7 @@
 
 * 🪟 Windows
   * [🐋 Docker-Compose - WSL2 [Recommended]](https://github.com/hypothe/bomi-cam-unity3dof-control/wiki/Docker-Compose-WSL2)
+  * [🐋 Docker- WSL2](https://github.com/hypothe/bomi-cam-unity3dof-control/wiki/Docker-WSL2)
   * [Native Windows]()
 
 * 🐧 Linux
