@@ -53,8 +53,6 @@ http://localhost:8080
 
 # Limitations
 
-# Limitations
-
 At the time of writing this, WSL does **not** support accessing USB devices (the devs are halfway through it, so this might change in the future). What this means is that, even if this project does run on WSL, you need to use a *pre-recorded video* instead of the live feed from the webcam in all steps.
 
 The video format should be `.mp4`, `.avi`, `.mkv`, or any other of the most common video file formats. It's enough to place it inside your local copy of the repository, **inside the markerlessBoMI_FaMa** folder, before spinning up the docker-compose (beware that, if you already have a built container, it will not see the new file, as the volume is not shared). Otherwise, you can copy the file into a running container with `docker cp`.
