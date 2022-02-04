@@ -39,6 +39,18 @@ http://localhost:8080
 
 - You are now ready to go!
 
+# Limitations
+
+At the time of writing this, WSL does **not** support accessing USB devices (the devs are halfway through it, so this might change in the future). What this means is that, even if this project does run on WSL, you need to use a *pre-recorded video* instead of the live feed from the webcam in all steps.
+
+The video format should be `.mp4`, `.avi`, `.mkv`, or any other of the most common video file formats. It's enough to place it inside your local copy of the repository, **inside the markerlessBoMI_FaMa** folder, before spinning up the docker-compose (beware that, if you already have a built container, it will not see the new file, as the volume is not shared). Otherwise, you can copy the file into a running container with `docker cp`.
+
+```bash
+$ docker cp path/to/file <container_name>:/root/biorob
+```
+
+You can find, at the bottom of the Python-Client GUI window that pops up, a text box with an `Ext. Video Source` button: clicking on it you will be prompted to select the video file that you wish to use as the source. You can then use it for the calibration, customization, and practice, or you can use different videos across those sections (selecting them as you did for the first one).
+
 # Notes
 
 For the development of this process, Docker Desktop was not used in favor of the Docker CLI installed inside the WSL2 as if it were native Linux. While the Docker site claims full compatibility now, its use hasn't been thoroughly tested. Feel free to open an issue for any problem regarding that (or replicate our dev build setup with Docker CLI inside WSL2, and follow the Docker-Compose Linux instructions reported in this wiki for Installing and Running).
