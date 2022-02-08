@@ -16,7 +16,11 @@ $ git clone https://github.com/hypothe/bomi-cam-unity3dof-control.git --recurse-
 
 - If you have [WSLG](https://github.com/microsoft/wslg) installed then go to the next step, as it will manage the XServer autonomously;
 - Otherwise you need to use an external XServer, such as [XMing](https://sourceforge.net/projects/xming/)
-  - note that, if using XMing, you can launch it leaving all settings as the default one beside the **Extra Settings** page, in which you have to *deselect* `[ ] Native opengl` and *select* `[x] Disable access control`
+  - note that, if using XMing, you can launch it leaving all settings as the default one beside the **Extra Settings** page, in which you have to *deselect* `[ ] Native opengl` and *select* `[x] Disable access control`.
+  - furthermore, you have to explicitly export the DISPLAY variable in your WSL, which can be done with
+```bash
+$ export DISPLAY=$(grep nameserver /etc/resolv.conf | awk '{print $2}'):0.0
+```
 
 - Then you can spin up the two containers that make up the project using the compose script provided in this repository
 
